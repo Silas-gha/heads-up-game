@@ -1,0 +1,19 @@
+{
+  "name": "Charades — Family & Party Game",
+  "short_name": "Charades",
+  "description": "Tilt-to-play party charades game with 27+ themed decks, custom decks, and local reaction replays.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0F0C24",
+  "theme_color": "#5B2EFF",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
