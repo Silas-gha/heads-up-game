@@ -85,7 +85,7 @@ export function HomeView({
             🎭
           </div>
           <div>
-            <h1>Charades!</h1>
+            <h1>Heads Up!</h1>
             <p>Family &amp; Party Game • Local Edition</p>
           </div>
         </div>

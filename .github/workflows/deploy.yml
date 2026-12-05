@@ -1,4 +1,4 @@
-name: Deploy Charades PWA to GitHub Pages
+name: Deploy Heads Up! PWA to GitHub Pages
 
 on:
   push:

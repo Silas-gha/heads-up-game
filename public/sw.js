@@ -1,4 +1,4 @@
-const CACHE_NAME = 'charades-pwa-v1';
+const CACHE_NAME = 'heads-up-pwa-v1';
 const SHELL_ASSETS = ['./', './index.html', './manifest.webmanifest', './icon.svg'];
 
 self.addEventListener('install', (event) => {

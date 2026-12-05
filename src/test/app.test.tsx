@@ -13,7 +13,7 @@ import {
   saveSettings,
 } from '../utils/storage';
 
-describe('Charades PWA data & storage', () => {
+describe('Heads Up! PWA data & storage', () => {
   beforeEach(() => {
     localStorage.clear();
   });
@@ -71,7 +71,7 @@ describe('Charades PWA data & storage', () => {
   });
 });
 
-describe('Charades PWA UI, time features & gameplay flow', () => {
+describe('Heads Up! PWA UI, time features & gameplay flow', () => {
   beforeEach(() => {
     localStorage.clear();
   });

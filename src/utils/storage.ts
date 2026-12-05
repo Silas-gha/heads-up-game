@@ -1,10 +1,10 @@
 import type { Deck, GameSettings, ReplayClip } from '../types/game';
 
-const CUSTOM_DECKS_KEY = 'charades.customDecks.v1';
-const RECENT_DECKS_KEY = 'charades.recentDecks.v1';
-const SETTINGS_KEY = 'charades.settings.v1';
+const CUSTOM_DECKS_KEY = 'heads-up.customDecks.v1';
+const RECENT_DECKS_KEY = 'heads-up.recentDecks.v1';
+const SETTINGS_KEY = 'heads-up.settings.v1';
 
-const REPLAY_DB_NAME = 'charades-replays-db';
+const REPLAY_DB_NAME = 'heads-up-replays-db';
 const REPLAY_STORE = 'replays';
 const MAX_REPLAYS = 10;
 

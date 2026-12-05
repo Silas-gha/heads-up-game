@@ -1,7 +1,7 @@
 {
-  "name": "Charades — Family & Party Game",
-  "short_name": "Charades",
-  "description": "Tilt-to-play party charades game with 27+ themed decks, custom decks, and local reaction replays.",
+  "name": "Heads Up! — Family & Party Game",
+  "short_name": "Heads Up!",
+  "description": "Tilt-to-play party Heads Up! game with 27+ themed decks, custom decks, and local reaction replays.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

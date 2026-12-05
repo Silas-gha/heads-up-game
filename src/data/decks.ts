@@ -99,7 +99,7 @@ export const BUILTIN_DECKS: Deck[] = [
   {
     id: 'act-it-out',
     title: 'Act It Out',
-    subtitle: 'Pure physical charades—zero words needed, big gestures encouraged',
+    subtitle: 'Pure physical Heads Up!—zero words needed, big gestures encouraged',
     category: 'Act It Out',
     badge: 'FREE',
     emoji: '🎭',
