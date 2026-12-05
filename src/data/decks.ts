@@ -514,4 +514,23 @@ export const BUILTIN_DECKS: Deck[] = [
       'Elf Archer', 'Dwarf Blacksmith', 'Werewolf', 'Vampire', 'Ghost Ship',
     ],
   },
+  {
+    id: 'capital-cities',
+    title: 'Capital Cities',
+    subtitle: 'Cities across every continent—act out culture, food, or landmarks',
+    category: 'Countries',
+    badge: 'NEW',
+    emoji: '🏛️',
+    gradient: ['#021cc7', '#38BDF8'],
+    words: [
+      'Tokyo', 'Brasilia', 'Paris', 'Rome', 'Washington D.C.',
+      'Ottawa', 'Mexico City', 'London', 'Madrid', 'Berlin',
+      'Seoul', 'Canberra', 'Cairo', 'New Delhi', 'Beijing',
+      'Buenos Aires', 'Athens', 'Bern', 'Amsterdam', 'Lisbon',
+      'Bangkok', 'Rabat', 'Reykjavik', 'Oslo', 'Stockholm',
+      'Ankara', 'Lima', 'Wellington', 'Dublin', 'Kingston',
+      'Nairobi', 'Pretoria', 'Hanoi', 'Manila', 'Bogota',
+      'Kyiv', 'Warsaw', 'Vienna', 'Brussels', 'Singapore',
+    ],
+  },
 ];
