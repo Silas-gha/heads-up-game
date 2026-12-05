@@ -1,6 +1,6 @@
-# Heads Up! Charades PWA
+# Heads Up! PWA
 
-A small, mobile-first party charades game I built for friends—free, ad-free, and open for anyone to play or use.
+A small, mobile-first party game I built for friends—free, ad-free, and open for anyone to play or use.
 
 **Play Live:** https://play-heads-up-free.pages.dev
 
