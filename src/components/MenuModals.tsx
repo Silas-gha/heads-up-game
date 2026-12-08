@@ -24,7 +24,7 @@ const TUTORIAL_STEPS = [
   },
   {
     title: 'Tilt to Answer',
-    body: 'Tilt down to score Correct and move to the next word. Tilt up to Pass. On Windows, use ↓ / ↑ keys or tap buttons.',
+    body: 'Tilt down to score Correct and move to the next word. Tap Pass to skip. On Windows, use ↓ / ↑ keys or tap buttons.',
   },
   {
     title: 'Be quick!',
@@ -167,7 +167,7 @@ export function MenuModal({ initialTab = 'menu', settings, onUpdateSettings, onC
             <div className="setting-row">
               <div>
                 <strong>Tilt Controls</strong>
-                <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>Tilt phone up/down during rounds</div>
+                <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>Tilt phone down to score Correct</div>
               </div>
               <button
                 type="button"

@@ -61,13 +61,10 @@ export function useTiltControls({ enabled, active, onTrigger }: UseTiltControlsO
         return;
       }
 
-      // Tilt forward/down -> Correct; Tilt back/up -> Pass
-      if (effectiveAngle > 34) {
+      // Tilt forward -> correct (backward tilt ignored)
+      if (effectiveAngle > 35) {
         armedRef.current = false;
         onTrigger('correct');
-      } else if (effectiveAngle < -34) {
-        armedRef.current = false;
-        onTrigger('pass');
       }
     };
 

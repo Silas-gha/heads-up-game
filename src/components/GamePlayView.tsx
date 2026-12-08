@@ -160,7 +160,7 @@ export function GamePlayView({
             Place on forehead
           </h2>
           <p style={{ maxWidth: 460, fontSize: '0.98rem', opacity: 0.92, margin: '0 0 12px' }}>
-            Tilt <strong>DOWN</strong> (or press <strong>↓ / C</strong>) for Correct, and tilt <strong>UP</strong>{' '}
+            Tilt <strong>DOWN</strong> (or press <strong>↓ / C</strong>) for Correct, and tap <strong>Pass</strong>{' '}
             (or press <strong>↑ / P</strong>) to Pass!
           </p>
 
