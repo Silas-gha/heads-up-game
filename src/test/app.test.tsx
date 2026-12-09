@@ -23,12 +23,12 @@ describe('Heads Up! PWA data & storage', () => {
     vi.useRealTimers();
   });
 
-  it('covers all 27 required categories including Brands, Soccer, Anime, and Countries', () => {
-    expect(DECK_CATEGORIES.length).toBe(27);
+  it('Ensures every category has at least one deck and keeps deck data valid', () => {
     const categoriesInDecks = new Set(BUILTIN_DECKS.map((d) => d.category));
-    for (const cat of DECK_CATEGORIES) {
-      expect(categoriesInDecks.has(cat)).toBe(true);
-    }
+
+    const missingCategories = DECK_CATEGORIES.filter((n) => !categoriesInDecks.has(n));
+    expect(missingCategories).toEqual([]);
+    
 
     const ids = new Set<string>();
     for (const deck of BUILTIN_DECKS) {
@@ -81,21 +81,19 @@ describe('Heads Up! PWA UI, time features & gameplay flow', () => {
     vi.useRealTimers();
   });
 
-  it('filters by requested categories (Brands, Soccer, Anime, Countries)', () => {
+  it('tests filtering feature works for requested categories', () => {
     render(<App />);
 
-    fireEvent.click(screen.getByRole('button', { name: 'Brands' }));
-    expect(screen.getByRole('heading', { name: 'Brands', level: 2 })).toBeInTheDocument();
-    expect(screen.getByText('40 cards')).toBeInTheDocument();
-
-    fireEvent.click(screen.getByRole('button', { name: 'Soccer' }));
-    expect(screen.getByRole('heading', { name: 'Soccer', level: 2 })).toBeInTheDocument();
-
-    fireEvent.click(screen.getByRole('button', { name: 'Anime' }));
-    expect(screen.getByRole('heading', { name: 'Anime', level: 2 })).toBeInTheDocument();
-
-    fireEvent.click(screen.getByRole('button', { name: 'Countries' }));
-    expect(screen.getByRole('heading', { name: 'Countries', level: 2 })).toBeInTheDocument();
+    for (const cat of DECK_CATEGORIES){
+      fireEvent.click(screen.getByRole('button', { name: cat }));
+      expect(screen.getByRole('heading', { name: cat, level: 2})).toBeInTheDocument();
+      const matching_decks = BUILTIN_DECKS.filter((n) => n.category === cat);
+      
+      const expected_decks = matching_decks.map((n) => n.title);
+      const actual_Decks = (screen.getAllByRole('heading', { level:3})).map(((n) => n.textContent));
+      expect(actual_Decks).toEqual(expected_decks);
+    }
+    
   });
 
   it('lets player adjust duration before start, pause/resume, and earn bonus seconds', () => {

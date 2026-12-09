@@ -136,7 +136,7 @@ export function HomeView({
             type="search"
             value={searchQuery}
             onChange={(e) => onSearchChange(e.target.value)}
-            placeholder="Search 27+ decks (Brands, Soccer, Anime, Countries...)"
+            placeholder="Search over 27+ decks (Brands, Soccer, Anime, Countries...)"
             aria-label="Search decks"
           />
         </label>
